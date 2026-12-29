@@ -1,2 +1,2 @@
-# ai-agent-platform
+# Orchesprig
 An AI agent management and orchestration platform concept with a visual builder, integrations, and centralized management.
